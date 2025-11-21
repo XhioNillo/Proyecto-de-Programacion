@@ -1,0 +1,209 @@
+/* ------------------------------
+   ESTILO SABANERO - 20 DE ENERO
+--------------------------------*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffe8c4, #ffdd9b);
+    color: #4b2e17;
+}
+
+/* ---------- NAVBAR HORIZONTAL ---------- */
+.navbar {
+    background: linear-gradient(135deg, #ff8d3d, #ff7426);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.nav-menu li a.active {
+    background: rgba(255, 255, 255, 0.3);
+    border-bottom: 3px solid white;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .nav-menu {
+        gap: 3px;
+    }
+    
+    .nav-menu li a {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 968px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .nav-logo {
+        margin-bottom: 15px;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Contenedor general */
+.container {
+    padding: 40px 20px;
+}
+
+.page-section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+/* Títulos principales */
+h1 {
+    font-size: 2.1rem;
+    font-weight: 800;
+    text-align: center;
+    color: #b30000;
+    text-shadow: 2px 2px 0px #ffb347;
+    margin-bottom: 10px;
+}
+
+/* Subtítulos */
+h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-top: 30px;
+    color: #8b3a00;
+    text-shadow: 1px 1px 0px #ffd699;
+}
+
+/* Descripción */
+.descripcion {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 25px auto;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* GRID principal */
+.grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* Tarjetas */
+.card {
+    display: block;
+    padding: 20px;
+    background: #fff7e6;
+    text-decoration: none;
+    border-radius: 15px;
+    border: 3px solid #ffb347;
+    box-shadow: 0px 5px 12px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* Titulos de cada tarjeta */
+.card h3 {
+    color: #a11a00;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    font-weight: 800;
+    text-shadow: 1px 1px 0px #ffd699;
+}
+
+/* Texto */
+.card p {
+    color: #4b2e17;
+    font-size: 0.96rem;
+    line-height: 1.4;
+}
+
+/* Hover festivo */
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #ff7b00;
+    box-shadow: 0px 12px 22px rgba(255, 136, 0, 0.4);
+    background-color: #fff0cc;
+}
+
+/* Efecto glow sabanero en hover */
+.card:hover h3 {
+    color: #d62800;
+    text-shadow: 2px 2px 6px rgba(255, 136, 0, 0.6);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px 15px;
+    }
+    
+    .page-section {
+        padding: 20px;
+    }
+}

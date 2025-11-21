@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f0ff;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* ---------- NAVBAR HORIZONTAL ---------- */
+.navbar {
+  background: linear-gradient(135deg, #7c5fd9, #5e3fc7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.nav-menu li a.active {
+  background: rgba(255, 255, 255, 0.3);
+  border-bottom: 3px solid white;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .nav-menu {
+    gap: 3px;
+  }
+  
+  .nav-menu li a {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 968px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+  
+  .nav-logo {
+    margin-bottom: 15px;
+  }
+  
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* ---------- ENCABEZADO ---------- */
+header {
+  background: #5e3fc7;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header .sub {
+  margin-top: 5px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ---------- CONTENIDO ---------- */
+.contenido {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border: 3px solid #d6c8ff;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+h2, h3 {
+  color: #5e3fc7;
+  font-family: 'Trebuchet MS', sans-serif;
+  letter-spacing: 1px;
+  margin-top: 20px;
+}
+
+.contenido img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: #5e3fc7;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  margin-top: 20px;
+}
